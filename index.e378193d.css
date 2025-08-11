@@ -1,0 +1,215 @@
+.stars {
+  display: flex;
+}
+
+.stars__star {
+  background-image: url("star.fa806e3c.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 16px;
+  height: 16px;
+}
+
+.stars__star:first-child, .stars__star:nth-child(2), .stars__star:first-child, .stars__star:nth-child(2), .stars__star:nth-child(3), .stars__star:first-child, .stars__star:nth-child(2), .stars__star:nth-child(3), .stars__star:nth-child(4), .stars__star:first-child {
+  background: url("star-active.2be54011.svg") center no-repeat;
+}
+
+.stars .stars__star:last-child {
+  margin-right: 0;
+}
+
+.product {
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #f3f3f3;
+  border-radius: 5px;
+  width: 200px;
+  padding: 32px 16px 16px;
+}
+
+.product__code {
+  color: #616070;
+  margin: 0 0 16px;
+}
+
+.product__rating {
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+  display: flex;
+}
+
+.product__review-count {
+  color: var(--text-accent-color);
+  margin: 0;
+}
+
+.product__buy-button {
+  color: #fff;
+  text-transform: uppercase;
+  background-color: var(--primary-color);
+  box-sizing: border-box;
+  border: 1px solid var(--primary-color);
+  border-radius: 5px;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+  text-decoration: none;
+  transition: all .2s;
+  display: flex;
+}
+
+.product__photo {
+  width: 160px;
+  height: 134px;
+  margin: 0 auto 40px;
+  display: block;
+}
+
+.product__title {
+  color: var(--text-accent-color);
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.product__buy-button:hover {
+  color: var(--primary-color);
+  background-color: #fff;
+}
+
+.product__price {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  display: flex;
+}
+
+.product__price-label {
+  color: #616070;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.product__price-value {
+  color: var(--text-accent-color);
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 18px;
+}
+
+body {
+  margin: 0;
+}
+
+:root {
+  --main-color: #00acdc;
+  --text-color: #000;
+  --nav-link-color: #060b35;
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+  font-weight: normal;
+  line-height: 14px;
+}
+
+.header {
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  display: flex;
+}
+
+[data-qa="nav-hover"]:hover {
+  color: var(--main-color);
+}
+
+.logo {
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+}
+
+.navigation__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.navigation__item:not(:last-child) {
+  margin-right: 20px;
+}
+
+.navigation__link {
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--nav-link-color);
+  align-items: center;
+  height: 60px;
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all .2s;
+  display: flex;
+  position: relative;
+}
+
+.navigation__link:hover, .is-active {
+  color: var(--main-color);
+}
+
+.is-active:after {
+  content: "";
+  background-color: var(--main-color);
+  border-radius: 2px;
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+html {
+  --primary-color: #00acdc;
+  --text-accent-color: #060b35;
+  --text-color: #616070;
+  color: var(--text-color);
+  font-family: Roboto, sans-serif;
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.catalog {
+  grid-template-columns: repeat(4, 200px);
+  justify-content: center;
+  justify-items: center;
+  gap: 46px 48px;
+  padding: 50px 40px;
+  display: grid;
+}
+
+@media screen and (width >= 488px) and (width <= 768px) {
+  .catalog {
+    grid-template-columns: repeat(2, 200px);
+    display: grid;
+  }
+}
+
+@media screen and (width >= 320px) and (width <= 488px) {
+  .catalog {
+    grid-template-columns: repeat(1, 200px);
+    display: grid;
+  }
+}
+
+@media screen and (width >= 768px) and (width <= 1023px) {
+  .catalog {
+    grid-template-columns: repeat(3, 200px);
+    display: grid;
+  }
+}
+/*# sourceMappingURL=index.e378193d.css.map */
